@@ -15,6 +15,6 @@ I build backend systems where data correctness and reliability matter — fintec
 - [welcome-way](https://github.com/DosymzhanKogabaev/welcome-way) — community platform; I owned the Cloudflare Workers backend: D1/Drizzle, R2 CDN with Range/ETag caching, JWT refresh rotation, auto-generated OpenAPI docs
 - [nymb](https://github.com/DosymzhanKogabaev/nymb) — Telegram Mini App on TON: wallet connect, transactions with on-chain confirmation, NFT minting
 - [task-processor](https://github.com/DosymzhanKogabaev/task-processor) — NestJS microservice with Kafka, PostgreSQL and Redis
-- 🔒 **FinSight AI** (private) — personal-finance SaaS on Cloudflare with LLM insights; happy to walk through the architecture
+- [FinSight AI](https://github.com/DosymzhanKogabaev/finsight-ai) — personal-finance SaaS on Cloudflare with LLM insights
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/dosymzhan-kogabayev) · dkogabayev@mail.ru · Telegram [@dosikisodd](https://t.me/dosikdev)
